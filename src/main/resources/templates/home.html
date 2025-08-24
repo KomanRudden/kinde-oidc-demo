@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Home</title>
+</head>
+<body>
+    <h1>Welcome, <span th:text="${user.givenName} + ' ' + ${user.familyName}"></span>!</h1>
+    <p>Email: <span th:text="${user.email}"></span></p>
+    <p>Permissions: <span th:text="${permissions}"></span></p>
+    <p>Example Feature Flag: <span th:text="${featureFlag}"></span></p>
+    <p>Roles: <span th:text="${roles}"></span></p>
+    <a href="/logout">Logout</a>
+</body>
+</html>
